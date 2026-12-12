@@ -82,6 +82,34 @@
         "quà quê"
       ],
       "notes": "Website identified; dedicated blog index and article pagination have not yet been verified. Search sitemap and site navigation before crawling."
+    },
+    {
+      "name": "Vườn Đắk Lắk",
+      "sourceType": "competitor",
+      "websiteUrl": "https://vuondaklak.com/",
+      "blogIndexUrl": "https://vuondaklak.com/category/blog/",
+      "crawlPolicy": "metadata_only",
+      "status": "discovered",
+      "topicSignals": [
+        "mật ong hoa cà phê",
+        "mắc ca",
+        "nông sản Đắk Lắk",
+        "mùa vụ"
+      ]
+    },
+    {
+      "name": "Go Vietnam Travel",
+      "sourceType": "research",
+      "websiteUrl": "https://govietnam.travel/",
+      "blogIndexUrl": "https://govietnam.travel/food/",
+      "crawlPolicy": "metadata_only",
+      "status": "discovered",
+      "topicSignals": [
+        "đặc sản vùng miền",
+        "văn hóa ẩm thực",
+        "mật ong hoa cà phê",
+        "du lịch nông nghiệp"
+      ]
     }
   ],
   "crawlSnapshot": {
@@ -457,6 +485,69 @@
         "note": "Các chuyên mục được nhìn thấy gồm Câu chuyện nông sản, Kiến thức nông nghiệp, Review, Yêu nấu ăn, Tin tức & Sự kiện, Cẩm nang quà tặng."
       }
     },
-    "nextAction": "Build a separate sitemap/pagination metadata crawler with source-specific allowlist, robots/terms checks, canonical URL dedupe, bounded concurrency and metadata-only extraction."
+    "nextAction": "Discover and fetch each allowed sitemap and paginated archive. Add URL-level records to a separate crawl-inventory.json rather than appending every record to this source registry.",
+    "additionalFindings": {
+      "vuonDakLak": {
+        "blogIndexUrl": "https://vuondaklak.com/category/blog/",
+        "articles": [
+          {
+            "title": "Mật ong hoa cà phê nguyên chất Đắk Lắk – Tinh hoa từ cao nguyên nắng gió",
+            "date": "2025-09-18",
+            "topic": "mật ong hoa cà phê",
+            "newAngle": "Mùa hoa và quy trình nuôi ong cần xác minh theo từng vùng; bài phỏng vấn người nuôi ong thay vì mô tả chung."
+          },
+          {
+            "title": "Mùa thu hoạch hạt macca Daklak",
+            "date": "2024-07-12",
+            "topic": "mắc ca / mùa vụ",
+            "newAngle": "Lịch thu hoạch cần đối chiếu theo giống, vùng và năm; cách chọn hạt và bảo quản sau thu hoạch."
+          }
+        ],
+        "note": "Nguồn có ích cho mùa vụ và câu chuyện nông sản; mọi thông tin mùa vụ cần kiểm chứng với cơ quan nông nghiệp/nhà vườn hiện tại."
+      },
+      "goVietnamTravel": {
+        "blogIndexUrl": "https://govietnam.travel/food/",
+        "articles": [
+          {
+            "title": "Mật ong hoa cà phê",
+            "url": "https://govietnam.travel/food/mat-ong-hoa-ca-phe-2/",
+            "topic": "đặc sản Đắk Lắk / văn hóa ẩm thực",
+            "newAngle": "Làm bài giải thích nguồn hoa và cách xác minh xuất xứ; đối chiếu dữ liệu mùa vụ từ nhiều nguồn độc lập."
+          }
+        ],
+        "note": "Nguồn biên tập du lịch có mô tả chi tiết về mùa hoa và bối cảnh vùng miền, nhưng các mốc mùa vụ, giá và khẳng định thuần hoa cần xác minh độc lập; không lấy làm dữ kiện mặc định."
+      },
+      "dacSanDakLakCurrentSite": {
+        "url": "https://dacsandaklak.com.vn/",
+        "contentSignals": [
+          "Tinh hoa cao nguyên",
+          "Tinh hoa núi rừng",
+          "Tự hào OCOP Đắk Lắk",
+          "Đặc sản vùng miền",
+          "Quà tặng doanh nghiệp"
+        ],
+        "latestVisibleTopics": [
+          {
+            "title": "Các loại hạt cà phê phổ biến và phong cách pha chế chuẩn vị",
+            "date": "2026-05-24",
+            "topic": "cà phê / pha chế",
+            "newAngle": "Hướng dẫn chọn hạt theo phương pháp pha; phân biệt giống, sơ chế, rang và phối trộn."
+          },
+          {
+            "title": "Nông nghiệp thông minh: Xu hướng phát triển bền vững trong thời đại số",
+            "date": "2026-05-25",
+            "topic": "nông nghiệp",
+            "newAngle": "Câu chuyện truy xuất nguồn gốc và dữ liệu vùng trồng từ ví dụ nhà cung cấp cụ thể."
+          },
+          {
+            "title": "Khám phá Phú Yên – Vẻ đẹp yên bình giữa miền duyên hải miền Trung",
+            "date": "2026-05-25",
+            "topic": "du lịch / địa phương",
+            "newAngle": "Mở rộng câu chuyện đặc sản từ cao nguyên đến duyên hải, tránh đóng khung thương hiệu chỉ Tây Nguyên."
+          }
+        ],
+        "note": "Đã tìm thấy bề mặt blog/tin tức trên domain .com.vn khác với domain .net đã đăng ký trước đó; cần coi đây là nguồn riêng và xác minh chủ thể vận hành."
+      }
+    }
   }
 }
