@@ -15,7 +15,8 @@
         "bột nông sản",
         "trái cây sấy",
         "social commerce"
-      ]
+      ],
+      "notes": "Homepage and public product/social presence identified; a dedicated blog index has not yet been verified. Search sitemap and site navigation before crawling."
     },
     {
       "name": "L'angfarm",
@@ -31,7 +32,8 @@
         "trà thảo mộc",
         "quà tặng",
         "cách sử dụng"
-      ]
+      ],
+      "notes": "Blog index reviewed. Page displays 13 pages and a mix of product-led SEO posts, gift guides and lifestyle content. Sampled first-page metadata; selected article reviewed for structure. No competitor article text or images copied."
     },
     {
       "name": "Đặc Sản Đắk Lắk",
@@ -46,7 +48,8 @@
         "mật ong",
         "đặc sản địa phương",
         "OCOP"
-      ]
+      ],
+      "notes": "Blog index discovered at https://dacsandaklak.net/tin-tuc/ in earlier discovery; current domain also exposes product/category pages. Crawl blog pagination and sitemap separately. Product copy includes health and origin claims; treat as unverified competitor claims, never reuse."
     },
     {
       "name": "Vua Đặc Sản",
@@ -61,7 +64,8 @@
         "hộp quà",
         "quà biếu",
         "đặc sản ba miền"
-      ]
+      ],
+      "notes": "Homepage includes a visible 'Góc bếp & kiến thức' section and curated gift-set pages. Exact blog index URL and pagination still to be mapped."
     },
     {
       "name": "Quà Quê Hương",
@@ -76,7 +80,145 @@
         "trà",
         "nông sản",
         "quà quê"
+      ],
+      "notes": "Website identified; dedicated blog index and article pagination have not yet been verified. Search sitemap and site navigation before crawling."
+    }
+  ],
+  "crawlSnapshot": {
+    "capturedAt": "2026-12-12",
+    "method": "public blog index metadata and selected article page review",
+    "coverageNote": "First-pass discovery only. Langfarm blog index exposes multiple pages (13 pages shown) and a sample of its article metadata was recorded. Other competitor sites require separate pagination and sitemap discovery; do not describe this as a complete crawl.",
+    "langfarmBlog": {
+      "url": "https://langfarm.com/blog",
+      "observedIndexCount": "13 pages displayed; page 1 sampled",
+      "sampledPosts": [
+        {
+          "title": "Tinh Dầu Nguyên Chất: Thư Giãn, Khử Mùi, Chăm Sóc Sức Khỏe & Làm Đẹp",
+          "date": "2025-09-12",
+          "topic": "tinh dầu / lifestyle",
+          "newAngle": "Cách đọc nhãn tinh dầu, phân biệt sản phẩm tạo hương và tinh dầu nguyên chất; tránh tuyên bố trị liệu."
+        },
+        {
+          "title": "Sáp Thơm: Khử Mùi, Tạo Hương Thơm Dễ Chịu, Giá Tốt",
+          "date": "2025-09-11",
+          "topic": "sản phẩm tạo hương",
+          "newAngle": "Không ưu tiên cho Quà Phố Núi; chỉ tham khảo cấu trúc bài tư vấn sản phẩm."
+        },
+        {
+          "title": "Nến Thơm: Mùi Hương Quyến Rũ, Cho Không Gian Lãng Mạn & Thư Thái",
+          "date": "2025-09-10",
+          "topic": "quà tặng / lifestyle",
+          "newAngle": "Cách chọn quà theo dịp và trải nghiệm; không đưa vào cụm đặc sản chính."
+        },
+        {
+          "title": "Kẹo Thập Cẩm Dẻo Langfarm: Đặc Sản Đà Lạt, Chất Lượng",
+          "date": "2025-09-09",
+          "topic": "kẹo / đặc sản chế biến",
+          "newAngle": "Cách đọc thành phần, tỷ lệ nguyên liệu, phụ gia và hạn dùng trên nhãn kẹo."
+        },
+        {
+          "title": "Kẹo Me Cay Langfarm: Chua Ngọt Cay Nồng, Chất Lượng",
+          "date": "2025-09-08",
+          "topic": "kẹo / món ăn vặt",
+          "newAngle": "Me trong ẩm thực Việt: cách dùng, cách bảo quản và tiêu chí chọn sản phẩm đóng gói."
+        },
+        {
+          "title": "Kẹo Dâu Tây Đà Lạt: Dẻo Dai, Hương Vị Tự Nhiên",
+          "date": "2025-09-07",
+          "topic": "kẹo / trái cây",
+          "newAngle": "Dâu tây Đà Lạt và các dạng chế biến; cần phân biệt hàm lượng trái cây với hương liệu theo nhãn."
+        },
+        {
+          "title": "Kẹo Dâu Tằm Đà Lạt: Đặc Sản, Hương Vị Tuổi Thơ",
+          "date": "2025-09-06",
+          "topic": "kẹo / trái cây",
+          "newAngle": "Dâu tằm trong món ăn và thức uống; công thức mới chỉ dùng nguyên liệu có hồ sơ rõ."
+        },
+        {
+          "title": "Bắp Rang Tỏi Ớt: Ăn Vặt Giòn Cay, Nhâm Nhi Cực Đã",
+          "date": "2025-08-29",
+          "topic": "snack / món ăn",
+          "newAngle": "Gợi ý món ăn vặt từ nông sản Việt; phân tích thành phần và dị ứng."
+        },
+        {
+          "title": "Bánh Cookie Macaron Đà Lạt: Hương Vị Nông Sản",
+          "date": "2025-08-28",
+          "topic": "bánh / quà tặng",
+          "newAngle": "Cách phối bánh và đặc sản khô trong hộp quà; checklist nhãn và bảo quản."
+        },
+        {
+          "title": "Bánh Biscotti Langfarm Đà Lạt: Bánh To Gấp Đôi, Hạt Nhiều Gấp Ba",
+          "date": "2025-08-27",
+          "topic": "bánh / hạt",
+          "newAngle": "Biscotti là gì, thành phần thường gặp và cách chọn theo khẩu vị."
+        },
+        {
+          "title": "Bánh Mứt Đặc Sản: Quà Biếu Tết Ý Nghĩa, Sang Trọng",
+          "date": "2025-08-26",
+          "topic": "quà Tết",
+          "newAngle": "Lập ngân sách hộp quà theo người nhận; ưu tiên thời hạn sử dụng và khả năng giao."
+        },
+        {
+          "title": "Cà Phê Nguyên Hạt Đặc Sản: Chất Lượng Tuyệt Hảo, Giá Tốt Nhất",
+          "date": "2025-08-25",
+          "topic": "cà phê",
+          "newAngle": "Cách chọn hạt theo giống, mức rang, ngày rang và phương pháp pha."
+        },
+        {
+          "title": "Cà Phê Bột Đặc Sản: Tuyển Chọn Hạt Cà Phê Chất Lượng Cao, Giá Tốt Nhất",
+          "date": "2025-08-24",
+          "topic": "cà phê",
+          "newAngle": "Cà phê bột phù hợp với phin hay máy; đọc ngày rang và độ mịn."
+        },
+        {
+          "title": "Cà Phê Đặc Sản: Nguồn Năng Lượng Tinh Túy, Đánh Thức Mọi Giác Quan",
+          "date": "2025-08-23",
+          "topic": "cà phê",
+          "newAngle": "Hướng dẫn cảm quan cà phê cho người mới, tránh tuyên bố sức khỏe."
+        },
+        {
+          "title": "Granola Siêu Hạt: Đặc Sản Dinh Dưỡng, Giảm Cân Tốt",
+          "date": "2025-08-22",
+          "topic": "hạt / granola",
+          "newAngle": "Cách đọc thành phần granola và khẩu phần; không lặp tuyên bố giảm cân."
+        },
+        {
+          "title": "Ngũ Hạt Thập Cẩm Đặc Sản: Nguồn Dinh Dưỡng Vàng Cho Cả Gia Đình",
+          "date": "2025-08-21",
+          "topic": "hạt / snack",
+          "newAngle": "Phối hạt theo khẩu vị, dị ứng và cách bảo quản sau mở gói."
+        },
+        {
+          "title": "Hạt Macca Đặc Sản: Dinh Dưỡng Vàng Cho Sức Khỏe",
+          "date": "2025-08-20",
+          "topic": "mắc ca",
+          "newAngle": "Mắc ca nguyên vỏ, nhân và sản phẩm rang: khác nhau ở quy cách và bảo quản."
+        },
+        {
+          "title": "Hạt Điều Vỏ Lụa Rang Muối: Đặc Sản Tây Nguyên",
+          "date": "2025-08-19",
+          "topic": "hạt điều",
+          "newAngle": "Hạt điều vỏ lụa và rang muối: tiêu chí chọn theo độ giòn, muối và bao bì."
+        },
+        {
+          "title": "Hạt Điều Vàng Langfarm: Đặc Sản Việt Nam Xuất Khẩu",
+          "date": "2025-08-18",
+          "topic": "hạt điều / xuất khẩu",
+          "articleUrl": "https://langfarm.com/blog/hat-dieu-vang-langfarm-dac-san-viet-nam-xuat-khau",
+          "newAngle": "Hành trình hạt điều Việt Nam: vùng nguyên liệu, chế biến, tiêu chuẩn và chứng từ xuất khẩu cần phân biệt rõ."
+        },
+        {
+          "title": "Hạnh Nhân Rang Muối Mỹ: Đặc Sản Bổ Dưỡng, Cao Cấp",
+          "date": "2025-08-17",
+          "topic": "hạt nhập khẩu",
+          "newAngle": "So sánh nguồn gốc nội địa và nhập khẩu trên nhãn; không dùng từ bổ dưỡng nếu không có căn cứ phù hợp."
+        }
+      ],
+      "observedStructure": "Index cards combine title, short promotional excerpt, category, author, date and view count. Selected full article example uses repeated promotional subheadings, product links and multiple images; Quà Phố Núi should instead use evidence-led guides, original photography and useful buying/storage advice.",
+      "reviewedArticleUrls": [
+        "https://langfarm.com/blog/hat-dieu-vang-langfarm-dac-san-viet-nam-xuat-khau",
+        "https://langfarm.com/blog/hat-macca-dac-san-dinh-duong-vang-cho-suc-khoe"
       ]
     }
-  ]
+  }
 }
