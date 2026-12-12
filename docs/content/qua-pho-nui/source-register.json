@@ -1,0 +1,82 @@
+{
+  "brandKey": "qua-pho-nui",
+  "policy": "Metadata-first competitor research. Store URLs, titles, dates, categories, headings, topic signals and short factual notes. Do not bulk-copy article bodies, images, product photography, illustrations or proprietary assets. Use public sources for discovery, then independently verify facts and write original copy.",
+  "sources": [
+    {
+      "name": "Tiệm Phố Núi",
+      "sourceType": "competitor",
+      "websiteUrl": "https://tiemphonui.com/",
+      "blogIndexUrl": "https://tiemphonui.com/",
+      "crawlPolicy": "metadata_only",
+      "status": "discovered",
+      "topicSignals": [
+        "đặc sản Tây Nguyên",
+        "mật ong",
+        "bột nông sản",
+        "trái cây sấy",
+        "social commerce"
+      ]
+    },
+    {
+      "name": "L'angfarm",
+      "sourceType": "competitor",
+      "websiteUrl": "https://langfarm.com/",
+      "blogIndexUrl": "https://langfarm.com/blog",
+      "crawlPolicy": "metadata_only",
+      "status": "approved",
+      "topicSignals": [
+        "đặc sản Đà Lạt",
+        "atisô",
+        "trái cây sấy",
+        "trà thảo mộc",
+        "quà tặng",
+        "cách sử dụng"
+      ]
+    },
+    {
+      "name": "Đặc Sản Đắk Lắk",
+      "sourceType": "competitor",
+      "websiteUrl": "https://dacsandaklak.com.vn/",
+      "blogIndexUrl": "https://dacsandaklak.net/tin-tuc/",
+      "crawlPolicy": "metadata_only",
+      "status": "discovered",
+      "topicSignals": [
+        "cà phê",
+        "mắc ca",
+        "mật ong",
+        "đặc sản địa phương",
+        "OCOP"
+      ]
+    },
+    {
+      "name": "Vua Đặc Sản",
+      "sourceType": "competitor",
+      "websiteUrl": "https://quabieudacsan.com.vn/",
+      "blogIndexUrl": "https://quabieudacsan.com.vn/",
+      "crawlPolicy": "metadata_only",
+      "status": "approved",
+      "topicSignals": [
+        "góc bếp",
+        "kiến thức đặc sản",
+        "hộp quà",
+        "quà biếu",
+        "đặc sản ba miền"
+      ]
+    },
+    {
+      "name": "Quà Quê Hương",
+      "sourceType": "competitor",
+      "websiteUrl": "https://quaquehuong.com/",
+      "blogIndexUrl": "https://quaquehuong.com/",
+      "crawlPolicy": "metadata_only",
+      "status": "discovered",
+      "topicSignals": [
+        "đặc sản vùng miền",
+        "cà phê",
+        "trà",
+        "nông sản",
+        "quà quê"
+      ]
+    }
+  ]
+}
