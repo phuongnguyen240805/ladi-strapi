@@ -85,6 +85,64 @@
     },
     "sourceData": {
       "type": "json"
+    },
+    "brandKey": {
+      "type": "string",
+      "default": "qua-pho-nui"
+    },
+    "seoTitle": {
+      "type": "string",
+      "maxLength": 70
+    },
+    "seoDescription": {
+      "type": "text",
+      "maxLength": 160
+    },
+    "focusKeyword": {
+      "type": "string"
+    },
+    "secondaryKeywords": {
+      "type": "json"
+    },
+    "searchIntent": {
+      "type": "enumeration",
+      "enum": [
+        "informational",
+        "commercial",
+        "transactional",
+        "navigational"
+      ]
+    },
+    "editorialStatus": {
+      "type": "enumeration",
+      "enum": [
+        "research",
+        "brief_ready",
+        "drafting",
+        "review",
+        "approved",
+        "rejected"
+      ],
+      "default": "research"
+    },
+    "factCheckStatus": {
+      "type": "enumeration",
+      "enum": [
+        "not_checked",
+        "needs_evidence",
+        "verified",
+        "rejected"
+      ],
+      "default": "not_checked"
+    },
+    "sourceReferences": {
+      "type": "json"
+    },
+    "originalityNotes": {
+      "type": "text"
+    },
+    "internalLinkTargets": {
+      "type": "json"
     }
   }
 }
