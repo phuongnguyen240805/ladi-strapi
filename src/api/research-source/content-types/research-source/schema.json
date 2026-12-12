@@ -1,0 +1,70 @@
+{
+  "kind": "collectionType",
+  "collectionName": "research_sources",
+  "info": {
+    "singularName": "research-source",
+    "pluralName": "research-sources",
+    "displayName": "Research Source",
+    "description": "Public competitor and reference source registry for editorial research"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "brandKey": {
+      "type": "string",
+      "default": "qua-pho-nui"
+    },
+    "sourceType": {
+      "type": "enumeration",
+      "enum": [
+        "competitor",
+        "government",
+        "research",
+        "supplier",
+        "internal"
+      ]
+    },
+    "websiteUrl": {
+      "type": "string",
+      "required": true
+    },
+    "blogIndexUrl": {
+      "type": "string"
+    },
+    "crawlPolicy": {
+      "type": "enumeration",
+      "enum": [
+        "metadata_only",
+        "snippet_only",
+        "manual_review",
+        "blocked"
+      ],
+      "default": "metadata_only"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "discovered",
+        "approved",
+        "paused",
+        "blocked"
+      ],
+      "default": "discovered"
+    },
+    "lastCheckedAt": {
+      "type": "datetime"
+    },
+    "notes": {
+      "type": "text"
+    },
+    "topicSignals": {
+      "type": "json"
+    }
+  }
+}
