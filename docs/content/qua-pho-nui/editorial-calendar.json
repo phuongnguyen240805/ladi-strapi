@@ -1,0 +1,80 @@
+{
+  "brandKey": "qua-pho-nui",
+  "language": "vi",
+  "initialTarget": 30,
+  "clusters": [
+    {
+      "cluster": "Cà phê cao nguyên",
+      "pillar": "Cà phê Việt Nam: vùng trồng, giống, sơ chế và cách chọn",
+      "topics": [
+        "Cà phê Robusta và Arabica khác nhau ở điểm nào?",
+        "Từ quả cà phê đến hạt rang: các công đoạn tạo nên hương vị",
+        "Cách chọn cà phê rang xay theo gu pha phin",
+        "Cà phê pha phin: tỷ lệ và thao tác cho người mới",
+        "Bảo quản cà phê hạt và cà phê bột đúng cách"
+      ]
+    },
+    {
+      "cluster": "Mật ong và sản vật",
+      "pillar": "Cẩm nang chọn mua và bảo quản mật ong",
+      "topics": [
+        "Mật ong hoa cà phê là gì? Cần xác minh gì về mùa hoa và vùng nuôi ong?",
+        "Cách đọc nhãn mật ong: thành phần, nguồn gốc, đơn vị đóng gói",
+        "Mật ong kết tinh có phải mật ong hỏng không?",
+        "Cách bảo quản mật ong theo hướng dẫn trên nhãn",
+        "Phân biệt mật ong theo nguồn hoa: điều gì có thể và không thể kết luận?"
+      ]
+    },
+    {
+      "cluster": "Hạt và nông sản",
+      "pillar": "Các loại hạt Việt Nam: cách chọn, dùng và bảo quản",
+      "topics": [
+        "Mắc ca nguyên hạt và nhân mắc ca: chọn loại nào?",
+        "Cách bảo quản mắc ca tránh ỉu và mất độ giòn",
+        "Hạt điều rang và hạt điều sấy: đọc nhãn trước khi mua",
+        "Tiêu đen và tiêu sọ: khác nhau về chế biến và cách dùng",
+        "Gợi ý kết hợp các loại hạt trong hộp quà"
+      ]
+    },
+    {
+      "cluster": "Trái cây sấy và món ngon",
+      "pillar": "Trái cây sấy Việt Nam: phương pháp chế biến và cách chọn",
+      "topics": [
+        "Sấy dẻo và sấy giòn khác nhau thế nào?",
+        "Cách đọc bảng thành phần trái cây sấy",
+        "Bảo quản trái cây sấy sau khi mở bao bì",
+        "5 cách dùng trái cây sấy trong bữa sáng và món tráng miệng",
+        "Chọn trái cây sấy làm quà: khối lượng, bao bì và hạn dùng"
+      ]
+    },
+    {
+      "cluster": "Văn hóa quà tặng",
+      "pillar": "Cẩm nang chọn hộp quà đặc sản Việt Nam",
+      "topics": [
+        "Chọn quà đặc sản cho gia đình theo khẩu vị",
+        "Hộp quà đặc sản cho đối tác: cách chọn theo ngân sách",
+        "Quà vùng miền: kể câu chuyện nguồn gốc sao cho đúng",
+        "Cách phối cà phê, trà và hạt trong một hộp quà",
+        "Checklist đặt quà doanh nghiệp: số lượng, thiệp, hóa đơn và giao hàng"
+      ]
+    },
+    {
+      "cluster": "Vùng đất và người làm",
+      "pillar": "Hành trình đặc sản Việt: từ vùng nguyên liệu đến bàn ăn",
+      "topics": [
+        "Mùa hoa cà phê và hành trình tạo nên mật ong cao nguyên",
+        "Một ngày thu hoạch cà phê: những chi tiết cần hỏi nhà vườn",
+        "Hợp tác xã nông sản: 7 câu hỏi nên đặt trước khi chọn nhà cung cấp",
+        "Truy xuất lô hàng thực phẩm: người mua nên xem thông tin gì?",
+        "Từ nguyên liệu địa phương đến sản phẩm quà tặng có giá trị"
+      ]
+    }
+  ],
+  "priorityFirstWave": [
+    "Cẩm nang chọn mua và bảo quản mật ong",
+    "Sấy dẻo và sấy giòn khác nhau thế nào?",
+    "Cách đọc bảng thành phần trái cây sấy",
+    "Cẩm nang chọn hộp quà đặc sản Việt Nam",
+    "Cà phê Robusta và Arabica khác nhau ở điểm nào?"
+  ]
+}

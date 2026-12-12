@@ -1,0 +1,553 @@
+{
+  "brandKey": "qua-pho-nui",
+  "policy": "Metadata-first competitor research. Store URLs, titles, dates, categories, headings, topic signals and short factual notes. Do not bulk-copy article bodies, images, product photography, illustrations or proprietary assets. Use public sources for discovery, then independently verify facts and write original copy.",
+  "sources": [
+    {
+      "name": "Tiệm Phố Núi",
+      "sourceType": "competitor",
+      "websiteUrl": "https://tiemphonui.com/",
+      "blogIndexUrl": "https://tiemphonui.com/",
+      "crawlPolicy": "metadata_only",
+      "status": "discovered",
+      "topicSignals": [
+        "đặc sản Tây Nguyên",
+        "mật ong",
+        "bột nông sản",
+        "trái cây sấy",
+        "social commerce"
+      ],
+      "notes": "Homepage and public product/social presence identified; a dedicated blog index has not yet been verified. Search sitemap and site navigation before crawling."
+    },
+    {
+      "name": "L'angfarm",
+      "sourceType": "competitor",
+      "websiteUrl": "https://langfarm.com/",
+      "blogIndexUrl": "https://langfarm.com/blog",
+      "crawlPolicy": "metadata_only",
+      "status": "approved",
+      "topicSignals": [
+        "đặc sản Đà Lạt",
+        "atisô",
+        "trái cây sấy",
+        "trà thảo mộc",
+        "quà tặng",
+        "cách sử dụng"
+      ],
+      "notes": "Blog index reviewed. Page displays 13 pages and a mix of product-led SEO posts, gift guides and lifestyle content. Sampled first-page metadata; selected article reviewed for structure. No competitor article text or images copied."
+    },
+    {
+      "name": "Đặc Sản Đắk Lắk",
+      "sourceType": "competitor",
+      "websiteUrl": "https://dacsandaklak.com.vn/",
+      "blogIndexUrl": "https://dacsandaklak.net/tin-tuc/",
+      "crawlPolicy": "metadata_only",
+      "status": "discovered",
+      "topicSignals": [
+        "cà phê",
+        "mắc ca",
+        "mật ong",
+        "đặc sản địa phương",
+        "OCOP"
+      ],
+      "notes": "Blog index discovered at https://dacsandaklak.net/tin-tuc/ in earlier discovery; current domain also exposes product/category pages. Crawl blog pagination and sitemap separately. Product copy includes health and origin claims; treat as unverified competitor claims, never reuse."
+    },
+    {
+      "name": "Vua Đặc Sản",
+      "sourceType": "competitor",
+      "websiteUrl": "https://quabieudacsan.com.vn/",
+      "blogIndexUrl": "https://quabieudacsan.com.vn/",
+      "crawlPolicy": "metadata_only",
+      "status": "approved",
+      "topicSignals": [
+        "góc bếp",
+        "kiến thức đặc sản",
+        "hộp quà",
+        "quà biếu",
+        "đặc sản ba miền"
+      ],
+      "notes": "Homepage includes a visible 'Góc bếp & kiến thức' section and curated gift-set pages. Exact blog index URL and pagination still to be mapped."
+    },
+    {
+      "name": "Quà Quê Hương",
+      "sourceType": "competitor",
+      "websiteUrl": "https://quaquehuong.com/",
+      "blogIndexUrl": "https://quaquehuong.com/",
+      "crawlPolicy": "metadata_only",
+      "status": "discovered",
+      "topicSignals": [
+        "đặc sản vùng miền",
+        "cà phê",
+        "trà",
+        "nông sản",
+        "quà quê"
+      ],
+      "notes": "Website identified; dedicated blog index and article pagination have not yet been verified. Search sitemap and site navigation before crawling."
+    },
+    {
+      "name": "Vườn Đắk Lắk",
+      "sourceType": "competitor",
+      "websiteUrl": "https://vuondaklak.com/",
+      "blogIndexUrl": "https://vuondaklak.com/category/blog/",
+      "crawlPolicy": "metadata_only",
+      "status": "discovered",
+      "topicSignals": [
+        "mật ong hoa cà phê",
+        "mắc ca",
+        "nông sản Đắk Lắk",
+        "mùa vụ"
+      ]
+    },
+    {
+      "name": "Go Vietnam Travel",
+      "sourceType": "research",
+      "websiteUrl": "https://govietnam.travel/",
+      "blogIndexUrl": "https://govietnam.travel/food/",
+      "crawlPolicy": "metadata_only",
+      "status": "discovered",
+      "topicSignals": [
+        "đặc sản vùng miền",
+        "văn hóa ẩm thực",
+        "mật ong hoa cà phê",
+        "du lịch nông nghiệp"
+      ]
+    }
+  ],
+  "crawlSnapshot": {
+    "capturedAt": "2026-12-12",
+    "method": "public blog index metadata and selected article page review",
+    "coverageNote": "Second discovery pass: metadata and topic sampling from public blog indexes, selected article pages and category pages. Partial, search-assisted crawl; not a complete sitemap crawl. No full article bodies or proprietary images copied.",
+    "langfarmBlog": {
+      "url": "https://langfarm.com/blog",
+      "observedIndexCount": "13 pages displayed; page 1 sampled",
+      "sampledPosts": [
+        {
+          "title": "Tinh Dầu Nguyên Chất: Thư Giãn, Khử Mùi, Chăm Sóc Sức Khỏe & Làm Đẹp",
+          "date": "2025-09-12",
+          "topic": "tinh dầu / lifestyle",
+          "newAngle": "Cách đọc nhãn tinh dầu, phân biệt sản phẩm tạo hương và tinh dầu nguyên chất; tránh tuyên bố trị liệu."
+        },
+        {
+          "title": "Sáp Thơm: Khử Mùi, Tạo Hương Thơm Dễ Chịu, Giá Tốt",
+          "date": "2025-09-11",
+          "topic": "sản phẩm tạo hương",
+          "newAngle": "Không ưu tiên cho Quà Phố Núi; chỉ tham khảo cấu trúc bài tư vấn sản phẩm."
+        },
+        {
+          "title": "Nến Thơm: Mùi Hương Quyến Rũ, Cho Không Gian Lãng Mạn & Thư Thái",
+          "date": "2025-09-10",
+          "topic": "quà tặng / lifestyle",
+          "newAngle": "Cách chọn quà theo dịp và trải nghiệm; không đưa vào cụm đặc sản chính."
+        },
+        {
+          "title": "Kẹo Thập Cẩm Dẻo Langfarm: Đặc Sản Đà Lạt, Chất Lượng",
+          "date": "2025-09-09",
+          "topic": "kẹo / đặc sản chế biến",
+          "newAngle": "Cách đọc thành phần, tỷ lệ nguyên liệu, phụ gia và hạn dùng trên nhãn kẹo."
+        },
+        {
+          "title": "Kẹo Me Cay Langfarm: Chua Ngọt Cay Nồng, Chất Lượng",
+          "date": "2025-09-08",
+          "topic": "kẹo / món ăn vặt",
+          "newAngle": "Me trong ẩm thực Việt: cách dùng, cách bảo quản và tiêu chí chọn sản phẩm đóng gói."
+        },
+        {
+          "title": "Kẹo Dâu Tây Đà Lạt: Dẻo Dai, Hương Vị Tự Nhiên",
+          "date": "2025-09-07",
+          "topic": "kẹo / trái cây",
+          "newAngle": "Dâu tây Đà Lạt và các dạng chế biến; cần phân biệt hàm lượng trái cây với hương liệu theo nhãn."
+        },
+        {
+          "title": "Kẹo Dâu Tằm Đà Lạt: Đặc Sản, Hương Vị Tuổi Thơ",
+          "date": "2025-09-06",
+          "topic": "kẹo / trái cây",
+          "newAngle": "Dâu tằm trong món ăn và thức uống; công thức mới chỉ dùng nguyên liệu có hồ sơ rõ."
+        },
+        {
+          "title": "Bắp Rang Tỏi Ớt: Ăn Vặt Giòn Cay, Nhâm Nhi Cực Đã",
+          "date": "2025-08-29",
+          "topic": "snack / món ăn",
+          "newAngle": "Gợi ý món ăn vặt từ nông sản Việt; phân tích thành phần và dị ứng."
+        },
+        {
+          "title": "Bánh Cookie Macaron Đà Lạt: Hương Vị Nông Sản",
+          "date": "2025-08-28",
+          "topic": "bánh / quà tặng",
+          "newAngle": "Cách phối bánh và đặc sản khô trong hộp quà; checklist nhãn và bảo quản."
+        },
+        {
+          "title": "Bánh Biscotti Langfarm Đà Lạt: Bánh To Gấp Đôi, Hạt Nhiều Gấp Ba",
+          "date": "2025-08-27",
+          "topic": "bánh / hạt",
+          "newAngle": "Biscotti là gì, thành phần thường gặp và cách chọn theo khẩu vị."
+        },
+        {
+          "title": "Bánh Mứt Đặc Sản: Quà Biếu Tết Ý Nghĩa, Sang Trọng",
+          "date": "2025-08-26",
+          "topic": "quà Tết",
+          "newAngle": "Lập ngân sách hộp quà theo người nhận; ưu tiên thời hạn sử dụng và khả năng giao."
+        },
+        {
+          "title": "Cà Phê Nguyên Hạt Đặc Sản: Chất Lượng Tuyệt Hảo, Giá Tốt Nhất",
+          "date": "2025-08-25",
+          "topic": "cà phê",
+          "newAngle": "Cách chọn hạt theo giống, mức rang, ngày rang và phương pháp pha."
+        },
+        {
+          "title": "Cà Phê Bột Đặc Sản: Tuyển Chọn Hạt Cà Phê Chất Lượng Cao, Giá Tốt Nhất",
+          "date": "2025-08-24",
+          "topic": "cà phê",
+          "newAngle": "Cà phê bột phù hợp với phin hay máy; đọc ngày rang và độ mịn."
+        },
+        {
+          "title": "Cà Phê Đặc Sản: Nguồn Năng Lượng Tinh Túy, Đánh Thức Mọi Giác Quan",
+          "date": "2025-08-23",
+          "topic": "cà phê",
+          "newAngle": "Hướng dẫn cảm quan cà phê cho người mới, tránh tuyên bố sức khỏe."
+        },
+        {
+          "title": "Granola Siêu Hạt: Đặc Sản Dinh Dưỡng, Giảm Cân Tốt",
+          "date": "2025-08-22",
+          "topic": "hạt / granola",
+          "newAngle": "Cách đọc thành phần granola và khẩu phần; không lặp tuyên bố giảm cân."
+        },
+        {
+          "title": "Ngũ Hạt Thập Cẩm Đặc Sản: Nguồn Dinh Dưỡng Vàng Cho Cả Gia Đình",
+          "date": "2025-08-21",
+          "topic": "hạt / snack",
+          "newAngle": "Phối hạt theo khẩu vị, dị ứng và cách bảo quản sau mở gói."
+        },
+        {
+          "title": "Hạt Macca Đặc Sản: Dinh Dưỡng Vàng Cho Sức Khỏe",
+          "date": "2025-08-20",
+          "topic": "mắc ca",
+          "newAngle": "Mắc ca nguyên vỏ, nhân và sản phẩm rang: khác nhau ở quy cách và bảo quản."
+        },
+        {
+          "title": "Hạt Điều Vỏ Lụa Rang Muối: Đặc Sản Tây Nguyên",
+          "date": "2025-08-19",
+          "topic": "hạt điều",
+          "newAngle": "Hạt điều vỏ lụa và rang muối: tiêu chí chọn theo độ giòn, muối và bao bì."
+        },
+        {
+          "title": "Hạt Điều Vàng Langfarm: Đặc Sản Việt Nam Xuất Khẩu",
+          "date": "2025-08-18",
+          "topic": "hạt điều / xuất khẩu",
+          "articleUrl": "https://langfarm.com/blog/hat-dieu-vang-langfarm-dac-san-viet-nam-xuat-khau",
+          "newAngle": "Hành trình hạt điều Việt Nam: vùng nguyên liệu, chế biến, tiêu chuẩn và chứng từ xuất khẩu cần phân biệt rõ."
+        },
+        {
+          "title": "Hạnh Nhân Rang Muối Mỹ: Đặc Sản Bổ Dưỡng, Cao Cấp",
+          "date": "2025-08-17",
+          "topic": "hạt nhập khẩu",
+          "newAngle": "So sánh nguồn gốc nội địa và nhập khẩu trên nhãn; không dùng từ bổ dưỡng nếu không có căn cứ phù hợp."
+        }
+      ],
+      "observedStructure": "Index cards combine title, short promotional excerpt, category, author, date and view count. Selected full article example uses repeated promotional subheadings, product links and multiple images; Quà Phố Núi should instead use evidence-led guides, original photography and useful buying/storage advice.",
+      "reviewedArticleUrls": [
+        "https://langfarm.com/blog/hat-dieu-vang-langfarm-dac-san-viet-nam-xuat-khau",
+        "https://langfarm.com/blog/hat-macca-dac-san-dinh-duong-vang-cho-suc-khoe"
+      ]
+    },
+    "competitorFindings": {
+      "tiemPhoNui": {
+        "blogIndexUrl": "https://tiemphonui.com/blogs/mat-ong",
+        "articles": [
+          {
+            "title": "Mật ong nguyên chất siêu “thần dược” tại Tiệm Phố Núi",
+            "url": "https://tiemphonui.com/blogs/mat-ong/mat-ong-nguyen-chat-sieu-than-duoc-tai-tiem-pho-nui",
+            "topic": "mật ong / nhận biết chất lượng",
+            "newAngle": "Đánh giá độ tin cậy của các phép thử dân gian; cách kiểm tra nhãn, hồ sơ lô và kiểm nghiệm.",
+            "risk": "Nguồn có các phép thử truyền miệng và claim sức khỏe; không tái sử dụng."
+          },
+          {
+            "title": "Top 8 loại mật ong chất lượng được ưa chuộng nhất hiện nay",
+            "url": "https://tiemphonui.com/blogs/mat-ong/phan-biet-cac-loai-mat-ong-tai-tiem-pho-nui",
+            "topic": "phân loại mật ong",
+            "newAngle": "So sánh mật ong theo nguồn hoa bằng dữ liệu có thể xác minh."
+          },
+          {
+            "title": "Mật ong hoa cà phê có tốt không? Lý do mật hoa cafe phổ biến",
+            "url": "https://tiemphonui.com/blogs/mat-ong/mat-ong-hoa-ca-phe-co-tot-khong",
+            "date": "2022-11-29",
+            "topic": "mật ong hoa cà phê",
+            "newAngle": "Nguồn hoa, mùa vụ theo từng vùng và cách truy xuất lô; loại bỏ claim điều trị."
+          },
+          {
+            "title": "Tại sao mật ong bị đóng đường? Mật ong kết tinh có dùng được không?",
+            "url": "https://tiemphonui.com/blogs/mat-ong/mat-ong-bi-dong-duong-nguyen-nhan-va-cach-xu-ly",
+            "topic": "kết tinh và bảo quản mật ong",
+            "newAngle": "Các yếu tố ảnh hưởng đến kết tinh và hướng dẫn theo nhà sản xuất; không kết luận thật giả bằng một dấu hiệu."
+          }
+        ],
+        "catalogSignals": [
+          "mật hoa cà phê",
+          "mật ong hoa nhãn",
+          "mật ong bánh tổ",
+          "mật ong lá cao su",
+          "mật ong hoa chôm chôm",
+          "mật ong lá keo",
+          "trà gừng",
+          "bột chuối xanh",
+          "tinh bột nghệ",
+          "mắc ca",
+          "hạt điều",
+          "chuối sấy",
+          "cốt chanh dây"
+        ],
+        "note": "Đã xác định Shopify blog handle /blogs/mat-ong; cần kiểm tra thêm các blog handle và pagination."
+      },
+      "dacSanDakLak": {
+        "blogIndexUrl": "https://dacsandaklak.net/tin-tuc/",
+        "categories": [
+          [
+            "Cà phê",
+            28
+          ],
+          [
+            "Mật ong",
+            15
+          ],
+          [
+            "Hạt dinh dưỡng",
+            18
+          ],
+          [
+            "Đặc sản khô",
+            12
+          ],
+          [
+            "Văn hóa Tây Nguyên",
+            10
+          ],
+          [
+            "Kinh nghiệm",
+            20
+          ]
+        ],
+        "articles": [
+          {
+            "title": "Cà phê Buôn Ma Thuột – Tinh hoa từ đất đỏ bazan",
+            "date": "2024-05-20",
+            "topic": "cà phê / vùng nguyên liệu",
+            "newAngle": "Thông tin vùng trồng, sơ chế và rang cần đọc trên nhãn."
+          },
+          {
+            "title": "Mật ong hoa cà phê có gì đặc biệt? Tại sao được ưa chuộng",
+            "date": "2024-05-18",
+            "topic": "mật ong",
+            "newAngle": "Xác minh nguồn hoa, vị trí đặt đàn ong và hồ sơ vụ thu hoạch."
+          },
+          {
+            "title": "Hạt Macca Đắk Lắk – Siêu thực phẩm cho sức khỏe",
+            "date": "2024-05-15",
+            "topic": "mắc ca",
+            "newAngle": "So sánh nguyên vỏ và nhân theo quy cách, độ tươi, bao bì, hạn dùng."
+          },
+          {
+            "title": "Đất đỏ bazan Đắk Lắk – Nền tảng tạo nên những đặc sản nổi tiếng",
+            "date": "2026-06-27",
+            "topic": "thổ nhưỡng",
+            "newAngle": "Kiến thức đất bazan, không suy diễn chất lượng SKU."
+          },
+          {
+            "title": "Tìm hiểu về văn hóa bến nước của người Ê Đê",
+            "date": "2026-06-29",
+            "topic": "văn hóa Tây Nguyên",
+            "newAngle": "Nghiên cứu văn hóa có nguồn đáng tin và bối cảnh cộng đồng."
+          }
+        ],
+        "note": "Danh mục hiển thị số lượng bài theo sáu chủ đề; số lượng chưa được xác minh bằng crawl toàn bộ."
+      },
+      "langfarm": {
+        "blogIndexUrl": "https://langfarm.com/blog",
+        "articles": [
+          {
+            "title": "8 Tác Dụng Tuyệt Vời Của Bột Lá Tía Tô Với Sức Khỏe",
+            "date": "2024-07-07",
+            "topic": "thảo mộc",
+            "newAngle": "Ứng dụng trong món ăn, đọc thành phần; tránh claim điều trị."
+          },
+          {
+            "title": "Cao Atisô Và Những Điều Cần Biết",
+            "date": "2024-07-07",
+            "topic": "atisô",
+            "newAngle": "Các dạng sản phẩm và cách đọc thành phần."
+          },
+          {
+            "title": "Bông Atiso Sấy Khô Đặc Sản Đà Lạt: Mát Gan, Giải Độc",
+            "date": "2025-03-14",
+            "topic": "atisô",
+            "newAngle": "Cách chọn, pha, bảo quản; không lặp claim giải độc."
+          },
+          {
+            "title": "Cách Sử Dụng Nấm Đông Trùng Hạ Thảo Khô Hiệu Quả Nhất",
+            "date": "2024-07-05",
+            "topic": "dược liệu",
+            "newAngle": "Đọc nhãn và làm theo hướng dẫn nhà sản xuất."
+          },
+          {
+            "title": "Quà Tết tặng khách hàng, đối tác, sếp: chọn gì cho đúng mực",
+            "date": "2026-11-20",
+            "topic": "quà Tết B2B",
+            "newAngle": "Checklist ngân sách, số lượng, logo, VAT, giao hàng, hạn dùng."
+          },
+          {
+            "title": "Quà Tết cho nhân viên: chọn theo ngân sách, số lượng",
+            "date": "2026-11-20",
+            "topic": "quà Tết B2B",
+            "newAngle": "Ma trận ngân sách, phân nhóm người nhận và logistics."
+          },
+          {
+            "title": "Tìm Kiếm Trái Cây Sấy Ngon? Khám Phá Ngay!",
+            "date": "2026-09-09",
+            "topic": "trái cây sấy",
+            "newAngle": "Checklist loại quả, phương pháp, thành phần, phụ gia, khối lượng, hạn dùng."
+          }
+        ],
+        "catalogSignals": [
+          "trái cây sấy dẻo",
+          "trái cây sấy giòn",
+          "mứt",
+          "nước cốt",
+          "trà thảo mộc",
+          "cà phê",
+          "hạt điều",
+          "mắc ca",
+          "set quà"
+        ],
+        "note": "Blog và danh mục sản phẩm đã rà soát; danh mục sản phẩm chỉ dùng để phát hiện topic, không tính là blog."
+      },
+      "vuaDacSan": {
+        "blogIndexUrl": "https://quabieudacsan.com.vn/",
+        "articles": [
+          {
+            "title": "Tác dụng của Giấm táo mèo",
+            "date": "2022-07-06",
+            "topic": "kiến thức sản vật",
+            "newAngle": "Giấm táo mèo: thành phần, nguồn nguyên liệu và cách dùng trong món ăn."
+          },
+          {
+            "title": "Cách làm nem rán ngon như nhà hàng",
+            "date": "2020-04-05",
+            "topic": "món ngon",
+            "newAngle": "Công thức nguyên bản, chọn nguyên liệu vùng miền."
+          },
+          {
+            "title": "Tôm xào húng quế",
+            "date": "2020-04-05",
+            "topic": "món ngon",
+            "newAngle": "Công thức món ăn và lựa chọn gia vị."
+          }
+        ],
+        "note": "Homepage có khối Góc bếp & kiến thức; bài hiển thị phần lớn cũ, cần xác định archive."
+      },
+      "quaQueHuong": {
+        "blogIndexUrl": "https://quaquehuong.com/",
+        "articles": [
+          {
+            "title": "MÓN QUÀ TỪ VÙNG ĐẤT CAO NGUYÊN: HỒNG TREO GIÓ",
+            "date": "2021-04-10",
+            "topic": "câu chuyện vùng đất",
+            "newAngle": "Quy trình, mùa vụ, điều kiện chế biến và tiêu chí chất lượng từ cơ sở được xác minh."
+          },
+          {
+            "title": "THAM QUAN VƯỜN CHUỐI LABA ĐÀ LẠT",
+            "date": "2021-04-10",
+            "topic": "nông trại",
+            "newAngle": "Phỏng vấn nhà vườn về vùng trồng, thu hoạch và chế biến."
+          },
+          {
+            "title": "Tổng Hợp 7 Loại Bơ Ngon Phổ Biến Nhất Việt Nam",
+            "topic": "nông sản",
+            "newAngle": "Giống bơ, mùa vụ và đặc điểm có dẫn nguồn nông nghiệp."
+          },
+          {
+            "title": "Độc Đáo Ly Cà Phê 3 Miền",
+            "topic": "cà phê",
+            "newAngle": "Khẩu vị và cách pha theo vùng miền, thử nghiệm công thức riêng."
+          },
+          {
+            "title": "Kẹo đậu phộng đặc sản Đà Nẵng, món ăn đặc sản nhất định phải thử 1 lần",
+            "topic": "quà tặng",
+            "newAngle": "Thành phần, kết cấu, bảo quản và chọn làm quà."
+          },
+          {
+            "title": "Top 10+ món đặc sản Đà Nẵng luôn được yêu thích nên chọn mua về làm quà tặng",
+            "topic": "quà tặng",
+            "newAngle": "Chọn quà theo người nhận, hạn dùng và vận chuyển."
+          },
+          {
+            "title": "Đặc sản Miền Tây làm quà có gì?",
+            "topic": "quà tặng",
+            "newAngle": "Chọn đặc sản theo khẩu vị, hạn dùng, vận chuyển."
+          }
+        ],
+        "note": "Các chuyên mục được nhìn thấy gồm Câu chuyện nông sản, Kiến thức nông nghiệp, Review, Yêu nấu ăn, Tin tức & Sự kiện, Cẩm nang quà tặng."
+      }
+    },
+    "nextAction": "Discover and fetch each allowed sitemap and paginated archive. Add URL-level records to a separate crawl-inventory.json rather than appending every record to this source registry.",
+    "additionalFindings": {
+      "vuonDakLak": {
+        "blogIndexUrl": "https://vuondaklak.com/category/blog/",
+        "articles": [
+          {
+            "title": "Mật ong hoa cà phê nguyên chất Đắk Lắk – Tinh hoa từ cao nguyên nắng gió",
+            "date": "2025-09-18",
+            "topic": "mật ong hoa cà phê",
+            "newAngle": "Mùa hoa và quy trình nuôi ong cần xác minh theo từng vùng; bài phỏng vấn người nuôi ong thay vì mô tả chung."
+          },
+          {
+            "title": "Mùa thu hoạch hạt macca Daklak",
+            "date": "2024-07-12",
+            "topic": "mắc ca / mùa vụ",
+            "newAngle": "Lịch thu hoạch cần đối chiếu theo giống, vùng và năm; cách chọn hạt và bảo quản sau thu hoạch."
+          }
+        ],
+        "note": "Nguồn có ích cho mùa vụ và câu chuyện nông sản; mọi thông tin mùa vụ cần kiểm chứng với cơ quan nông nghiệp/nhà vườn hiện tại."
+      },
+      "goVietnamTravel": {
+        "blogIndexUrl": "https://govietnam.travel/food/",
+        "articles": [
+          {
+            "title": "Mật ong hoa cà phê",
+            "url": "https://govietnam.travel/food/mat-ong-hoa-ca-phe-2/",
+            "topic": "đặc sản Đắk Lắk / văn hóa ẩm thực",
+            "newAngle": "Làm bài giải thích nguồn hoa và cách xác minh xuất xứ; đối chiếu dữ liệu mùa vụ từ nhiều nguồn độc lập."
+          }
+        ],
+        "note": "Nguồn biên tập du lịch có mô tả chi tiết về mùa hoa và bối cảnh vùng miền, nhưng các mốc mùa vụ, giá và khẳng định thuần hoa cần xác minh độc lập; không lấy làm dữ kiện mặc định."
+      },
+      "dacSanDakLakCurrentSite": {
+        "url": "https://dacsandaklak.com.vn/",
+        "contentSignals": [
+          "Tinh hoa cao nguyên",
+          "Tinh hoa núi rừng",
+          "Tự hào OCOP Đắk Lắk",
+          "Đặc sản vùng miền",
+          "Quà tặng doanh nghiệp"
+        ],
+        "latestVisibleTopics": [
+          {
+            "title": "Các loại hạt cà phê phổ biến và phong cách pha chế chuẩn vị",
+            "date": "2026-05-24",
+            "topic": "cà phê / pha chế",
+            "newAngle": "Hướng dẫn chọn hạt theo phương pháp pha; phân biệt giống, sơ chế, rang và phối trộn."
+          },
+          {
+            "title": "Nông nghiệp thông minh: Xu hướng phát triển bền vững trong thời đại số",
+            "date": "2026-05-25",
+            "topic": "nông nghiệp",
+            "newAngle": "Câu chuyện truy xuất nguồn gốc và dữ liệu vùng trồng từ ví dụ nhà cung cấp cụ thể."
+          },
+          {
+            "title": "Khám phá Phú Yên – Vẻ đẹp yên bình giữa miền duyên hải miền Trung",
+            "date": "2026-05-25",
+            "topic": "du lịch / địa phương",
+            "newAngle": "Mở rộng câu chuyện đặc sản từ cao nguyên đến duyên hải, tránh đóng khung thương hiệu chỉ Tây Nguyên."
+          }
+        ],
+        "note": "Đã tìm thấy bề mặt blog/tin tức trên domain .com.vn khác với domain .net đã đăng ký trước đó; cần coi đây là nguồn riêng và xác minh chủ thể vận hành."
+      }
+    }
+  }
+}

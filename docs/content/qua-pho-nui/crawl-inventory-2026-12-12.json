@@ -1,0 +1,127 @@
+{
+  "brandKey": "qua-pho-nui",
+  "capturedAt": "2026-12-12",
+  "crawlType": "metadata_and_topic_discovery",
+  "completeness": "partial_not_full_archive_crawl",
+  "policy": "Store public URL/title/date/category/topic signals and editorial notes. Do not copy article bodies, images, or distinctive phrasing. Verify every factual claim from primary sources before publishing.",
+  "records": [
+    {
+      "source": "Tiệm Phố Núi",
+      "url": "https://tiemphonui.com/blogs/mat-ong/mat-ong-nguyen-chat-sieu-than-duoc-tai-tiem-pho-nui",
+      "title": "Mật ong nguyên chất siêu “thần dược” tại Tiệm Phố Núi",
+      "topic": "mật ong / nhận biết",
+      "newAngle": "Các phương pháp kiểm tra mật ong tại nhà có đáng tin không? Nhãn, kiểm nghiệm và truy xuất lô.",
+      "risk": "Tiêu đề và nội dung có claim sức khỏe; không tái sử dụng."
+    },
+    {
+      "source": "Tiệm Phố Núi",
+      "url": "https://tiemphonui.com/blogs/mat-ong/phan-biet-cac-loai-mat-ong-tai-tiem-pho-nui",
+      "title": "Top 8 loại mật ong chất lượng được ưa chuộng nhất hiện nay",
+      "topic": "mật ong / phân loại",
+      "newAngle": "So sánh các nguồn hoa và giới hạn của việc nhận biết bằng cảm quan."
+    },
+    {
+      "source": "Tiệm Phố Núi",
+      "url": "https://tiemphonui.com/blogs/mat-ong/mat-ong-hoa-ca-phe-co-tot-khong",
+      "title": "Mật ong hoa cà phê có tốt không?",
+      "date": "2022-11-29",
+      "topic": "mật ong hoa cà phê",
+      "newAngle": "Mật ong hoa cà phê: nguồn hoa, mùa vụ từng địa phương và dữ liệu lô hàng."
+    },
+    {
+      "source": "Tiệm Phố Núi",
+      "url": "https://tiemphonui.com/blogs/mat-ong/mat-ong-bi-dong-duong-nguyen-nhan-va-cach-xu-ly",
+      "title": "Tại sao mật ong bị đóng đường?",
+      "topic": "mật ong / kết tinh",
+      "newAngle": "Vì sao mật ong kết tinh và cách bảo quản theo hướng dẫn nhà sản xuất."
+    },
+    {
+      "source": "Đặc Sản Đắk Lắk",
+      "url": "https://dacsandaklak.net/tin-tuc/",
+      "title": "Tin tức – Đặc Sản Đắk Lắk",
+      "topic": "cà phê, mật ong, hạt dinh dưỡng, đặc sản khô, văn hóa Tây Nguyên",
+      "newAngle": "Tạo các bài chuyên sâu từng cụm với dữ liệu địa phương và nguồn sơ cấp."
+    },
+    {
+      "source": "Đặc Sản Đắk Lắk",
+      "url": "https://dacsandaklak.net/product/mat-ong-hoa-ca-phe/",
+      "title": "Mật ong hoa cà phê",
+      "topic": "mật ong / product page",
+      "newAngle": "Bài giáo dục người mua độc lập về truy xuất nguồn hoa, hồ sơ kiểm nghiệm và nhãn.",
+      "risk": "Trang sản phẩm có nhiều claim dinh dưỡng/điều trị và các mẹo thử tại nhà; không dùng làm căn cứ."
+    },
+    {
+      "source": "Đặc Sản Đắk Lắk",
+      "url": "https://dacsandaklak.com.vn/",
+      "title": "Đặc Sản Đắk Lắk – Tin tức & Bài viết mới nhất",
+      "topic": "cà phê, nông nghiệp thông minh, du lịch, OCOP, quà doanh nghiệp",
+      "newAngle": "Bài về quà doanh nghiệp đặc sản địa phương và cách xác minh tiêu chuẩn/OCOP."
+    },
+    {
+      "source": "L'angfarm",
+      "url": "https://langfarm.com/blog",
+      "title": "Blog L'angfarm",
+      "topic": "trái cây sấy, mứt, trà, cà phê, quà tặng",
+      "newAngle": "Cẩm nang chọn và bảo quản từng dòng đặc sản; không bê cấu trúc quảng cáo sản phẩm."
+    },
+    {
+      "source": "L'angfarm",
+      "url": "https://langfarm.com/blog/hat-dieu-vang-langfarm-dac-san-viet-nam-xuat-khau",
+      "title": "Hạt Điều Vàng Langfarm: Đặc Sản Việt Nam Xuất Khẩu",
+      "topic": "hạt điều / xuất khẩu",
+      "newAngle": "Hồ sơ xuất khẩu thực phẩm: quy cách, nhãn, chứng từ và yêu cầu thị trường."
+    },
+    {
+      "source": "Vua Đặc Sản",
+      "url": "https://quabieudacsan.com.vn/",
+      "title": "Góc bếp & kiến thức",
+      "topic": "món ngon / kiến thức đặc sản",
+      "newAngle": "Công thức nấu ăn có sử dụng nguyên liệu đặc sản và hướng dẫn chọn mua."
+    },
+    {
+      "source": "Quà Quê Hương",
+      "url": "https://quaquehuong.com/",
+      "title": "Cẩm nang quà tặng và câu chuyện nông sản",
+      "topic": "quà tặng / vùng miền",
+      "newAngle": "Chọn quà theo người nhận, hạn dùng, vận chuyển và ngân sách."
+    },
+    {
+      "source": "Vườn Đắk Lắk",
+      "url": "https://vuondaklak.com/category/blog/",
+      "title": "Lưu trữ Blog",
+      "topic": "mật ong hoa cà phê, mắc ca, mùa vụ",
+      "newAngle": "Phỏng vấn nhà vườn/người nuôi ong; đối chiếu mùa vụ theo năm và địa bàn."
+    },
+    {
+      "source": "Vườn Đắk Lắk",
+      "url": "https://vuondaklak.com/category/blog/",
+      "title": "Mùa thu hoạch hạt macca Daklak",
+      "date": "2024-07-12",
+      "topic": "mắc ca / mùa vụ",
+      "newAngle": "Mùa thu hoạch thay đổi theo vùng/giống/năm; hướng dẫn nhận biết độ tươi và bảo quản."
+    },
+    {
+      "source": "Go Vietnam Travel",
+      "url": "https://govietnam.travel/food/mat-ong-hoa-ca-phe-2/",
+      "title": "Mật ong hoa cà phê",
+      "topic": "đặc sản / văn hóa ẩm thực",
+      "newAngle": "Bối cảnh văn hóa mùa hoa, có đối chiếu lịch mùa vụ bằng nguồn nông nghiệp địa phương.",
+      "risk": "Mùa vụ, giá và mô tả thuần hoa trên trang cần kiểm chứng độc lập."
+    }
+  ],
+  "topicGaps": [
+    "Chọn cà phê theo giống, mức rang, ngày rang và cách pha",
+    "Đọc nhãn thực phẩm đóng gói: thành phần, phụ gia, khối lượng, hạn dùng",
+    "Phân biệt sấy dẻo, sấy giòn và sấy thăng hoa",
+    "Bảo quản mắc ca, hạt điều và trái cây sấy sau khi mở gói",
+    "Checklist quà doanh nghiệp: số lượng, ngân sách, logo, VAT, giao hàng",
+    "Truy xuất nguồn gốc theo lô: người mua cần xem những gì",
+    "Văn hóa Ê Đê và Tây Nguyên qua nguồn tư liệu, phỏng vấn có kiểm chứng"
+  ],
+  "limitations": [
+    "Chưa quét toàn bộ sitemap/archive và pagination.",
+    "Một số bản ghi là trang danh mục hoặc trang sản phẩm, được giữ riêng làm tín hiệu chủ đề chứ không tính là blog post.",
+    "Không có số liệu traffic, thứ hạng hay doanh thu được xác minh.",
+    "Không lưu/copy bài viết đầy đủ hoặc hình ảnh đối thủ."
+  ]
+}
